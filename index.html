@@ -12,11 +12,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: a soft light grey page; a blue to cyan gradient is the one accent, used on headings, buttons and data; a live waveform runs through the hero */
+/* Layout: a light page with rich blue tints; a blue to cyan gradient is the one accent, used on headings, buttons and data; a live waveform runs through the hero */
 :root{
-  --bg:#eef1f6; --bg-2:#e3e8f0; --bg-3:#d8e0eb; --card:#f9fafc; --fg:#08112a; --muted:#3f4a63; --line:rgba(8,17,42,.13);
-  --blue:#2563eb; --cyan:#06b6d4; --ink:#1d4ed8; --grad:linear-gradient(100deg,#2563eb 0%,#0ea5e9 55%,#06b6d4 100%);
-  --shadow:0 1px 2px rgba(8,17,42,.06),0 12px 30px -14px rgba(30,58,138,.22);
+  --bg:#e4ecf8; --bg-2:#d5e2f5; --bg-3:#c6d7f0; --card:#f5f8fe; --fg:#040b22; --muted:#2f3b5c; --line:rgba(29,78,216,.16);
+  --blue:#1d4ed8; --cyan:#0891b2; --ink:#1e3a8a; --grad:linear-gradient(100deg,#1d4ed8 0%,#0369a1 55%,#0891b2 100%);
+  --shadow:0 1px 2px rgba(4,11,34,.08),0 14px 32px -14px rgba(29,78,216,.32);
   --sans:"Inter","Segoe UI",system-ui,sans-serif;
   --display:"Space Grotesk","Inter",system-ui,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
@@ -25,7 +25,7 @@
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:rgba(238,241,246,.92)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:rgba(228,236,248,.92)}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
 .wrap{max-width:var(--maxw);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -34,7 +34,7 @@ a{color:inherit}
 .gt,h1 em,h2 em,.vcard h3 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 
 /* nav: floating white pill */
-.nav{position:fixed;z-index:50;left:50%;top:calc(env(safe-area-inset-top,0px) + 14px);transform:translateX(-50%);display:flex;align-items:center;gap:2px;padding:6px;border-radius:999px;background:rgba(249,250,252,.88);border:1px solid var(--line);box-shadow:0 10px 30px -12px rgba(11,21,48,.18);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);max-width:calc(100% - 24px)}
+.nav{position:fixed;z-index:50;left:50%;top:calc(env(safe-area-inset-top,0px) + 14px);transform:translateX(-50%);display:flex;align-items:center;gap:2px;padding:6px;border-radius:999px;background:rgba(245,248,254,.9);border:1px solid var(--line);box-shadow:0 10px 30px -12px rgba(11,21,48,.18);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);max-width:calc(100% - 24px)}
 .nav a{color:var(--fg);text-decoration:none;font-size:.84rem;font-weight:600;padding:8px 14px;border-radius:999px;white-space:nowrap;transition:background .25s,color .25s}
 .nav a:hover,.nav a.on{background:var(--bg-3);color:var(--ink)}
 .nav a.cta-n{background:var(--grad);color:#fff}
@@ -48,7 +48,7 @@ a{color:inherit}
 .hero{position:relative;overflow:hidden;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 132px);padding-bottom:0;background:
   radial-gradient(60% 55% at 88% 8%,rgba(6,182,212,.16),transparent 70%),
   radial-gradient(55% 60% at 6% 30%,rgba(37,99,235,.13),transparent 70%),
-  linear-gradient(180deg,#e8edf5 0%,#eef1f6 100%)}
+  linear-gradient(180deg,#d6e3f7 0%,#e4ecf8 100%)}
 .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(37,99,235,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(37,99,235,.06) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 72%);pointer-events:none}
 .hero .wrap{position:relative;z-index:2}
 .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(3rem,10vw,8rem);line-height:.92;letter-spacing:-.05em;margin:18px 0 0}
@@ -75,7 +75,7 @@ a{color:inherit}
 .waves .axis{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
 
 .stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-bottom:56px}
-.stat{padding:22px 22px 24px;border-radius:20px;background:rgba(249,250,252,.85);border:1px solid var(--line);box-shadow:var(--shadow);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.stat{padding:22px 22px 24px;border-radius:20px;background:rgba(245,248,254,.9);border:1px solid var(--line);box-shadow:var(--shadow);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .stat .n{font-family:var(--display);font-weight:700;font-size:clamp(2rem,4.2vw,3.2rem);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat .n sup{font-size:.45em;vertical-align:top;margin-left:2px}
 .stat .l{font-size:.86rem;color:var(--muted);margin-top:8px}
@@ -182,8 +182,8 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(2.1rem,5vw,3.8rem)
 .vcard:nth-child(1){background:var(--grad);color:#fff;border-color:transparent}
 .vcard:nth-child(1) h3 em{background:none;-webkit-text-fill-color:#fff;color:#fff;opacity:.85}
 .vcard:nth-child(2){background:var(--card)}
-.vcard:nth-child(3){background:#e1e9fa}
-.vcard:nth-child(4){background:#dcf0f4}
+.vcard:nth-child(3){background:#d0def7}
+.vcard:nth-child(4){background:#c9e7ef}
 .vcard .role{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
 .vcard h3{margin:10px 0 0;font-family:var(--display);font-weight:700;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.045em;line-height:1}
 .vcard p{margin:14px 0 0;font-size:1.02rem;opacity:.85;max-width:42ch}
@@ -227,7 +227,7 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(2.1rem,5vw,3.8rem)
 .bar b{font-family:var(--mono);font-weight:500;text-align:right}
 
 /* contact: light panel with a soft glow */
-.contact{position:relative;overflow:hidden;background:linear-gradient(180deg,#e3e8f0,#d9e3f1)}
+.contact{position:relative;overflow:hidden;background:linear-gradient(180deg,#cfdcf3,#bfd3f0)}
 .contact .wrap{position:relative;z-index:1}
 .contact h2{font-size:clamp(2.5rem,7vw,5.6rem);max-width:13ch}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px;align-items:start}
@@ -348,9 +348,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
   <div class="waves" aria-hidden="true">
     <div class="axis"></div>
-    <svg class="w3" viewBox="0 0 2400 200" preserveAspectRatio="none"><path id="p3" fill="none" stroke="#06b6d4" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
-    <svg class="w2" viewBox="0 0 2400 200" preserveAspectRatio="none"><path id="p2" fill="none" stroke="#0ea5e9" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
-    <svg class="w1" viewBox="0 0 2400 200" preserveAspectRatio="none"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".5" stop-color="#06b6d4"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><path id="p1" fill="none" stroke="url(#wg)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+    <svg class="w3" viewBox="0 0 2400 200" preserveAspectRatio="none"><path id="p3" fill="none" stroke="#0891b2" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+    <svg class="w2" viewBox="0 0 2400 200" preserveAspectRatio="none"><path id="p2" fill="none" stroke="#0369a1" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+    <svg class="w1" viewBox="0 0 2400 200" preserveAspectRatio="none"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset=".5" stop-color="#0891b2"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs><path id="p1" fill="none" stroke="url(#wg)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
   </div>
   <div class="wrap">
     <div class="stats">
